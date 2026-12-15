@@ -1,0 +1,40 @@
+{
+  "name": "Fernanda Lava Jato",
+  "short_name": "Fernanda Lava Jato",
+  "description": "Lava Jato em Recife - Lavagem, Polimento, Higienização e Proteção Cerâmica. Qualidade e confiança há mais de 15 anos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["automotive", "business", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Agendar no WhatsApp",
+      "short_name": "WhatsApp",
+      "description": "Abrir WhatsApp para agendar serviço",
+      "url": "https://wa.me/5581999999999?text=Olá! Gostaria de agendar um serviço na Fernanda Lava Jato.",
+      "icons": [{ "src": "/icon.svg", "sizes": "32x32" }]
+    },
+    {
+      "name": "Ligar",
+      "short_name": "Telefone",
+      "description": "Ligar para agendar serviço",
+      "url": "tel:+5581999999999",
+      "icons": [{ "src": "/icon.svg", "sizes": "32x32" }]
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": []
+}
