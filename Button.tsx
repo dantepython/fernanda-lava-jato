@@ -81,8 +81,8 @@ Button.displayName = 'Button';
 
 export const WhatsAppButton = forwardRef<HTMLAnchorElement, Omit<ButtonProps, 'variant' | 'loading'>>(
   ({ size = 'md', fullWidth = false, className = '', children = 'Falar no WhatsApp', href, ...props }, ref) => {
-    const phoneNumber = '5581999999999';
-    const message = encodeURIComponent('Olá! Gostaria de agendar um serviço na Fernanda Lava Jato.');
+    const phoneNumber = '5581991929532';
+    const message = encodeURIComponent('Olá! Gostaria de agendar um serviço.');
     const whatsappUrl = href || `https://wa.me/${phoneNumber}?text=${message}`;
 
     return (
